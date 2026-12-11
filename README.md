@@ -1,6 +1,6 @@
 # Java Rate Limiter Implementations
 
-![Java CI with Maven](https://github.com)
+[![Java CI with Maven](https://github.com)](https://github.com)
 
 
 A lightweight, thread-safe, in-memory Java implementation of five classic rate-limiting algorithms. Built with standard Java concurrency primitives (`ConcurrentHashMap` and per-key `synchronized` locks) with zero external dependencies.
