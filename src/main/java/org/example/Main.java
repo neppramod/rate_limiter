@@ -13,17 +13,17 @@ public class Main {
 
 
         Clock clock = Clock.systemUTC();
-        IO.println(rateLimiter.allowRequest("1", clock.millis()));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis()));
 
-        IO.println(rateLimiter.allowRequest("1", clock.millis()));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis()));
 
-        IO.println(rateLimiter.allowRequest("1", clock.millis()));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis()));
 
-        IO.println(rateLimiter.allowRequest("1", clock.millis()));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis()));
 
-        IO.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
-        IO.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
-        IO.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
-        IO.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
+        System.out.println(rateLimiter.allowRequest("1", clock.millis() + 1000));
     }
 }
